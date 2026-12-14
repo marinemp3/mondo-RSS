@@ -8,126 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python RSS Feed Generator (Selenium)</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:35:29 +0900</lastBuildDate>
-    <item>
-      <title>河北省 单位公积金职工信息变更业务指南</title>
-      <link>https://m12333.cn/qa/szkrd.html</link>
-      <description>河北省 单位公积金职工信息变更业务指南 - https://m12333.cn/qa/szkrd.html</description>
-      <guid isPermaLink="false">1b8cdb8186d39297c3c14e9d181ed987</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>河北省省直住房公积金单位信息变更业务指南</title>
-      <link>https://m12333.cn/qa/szkre.html</link>
-      <description>河北省省直住房公积金单位信息变更业务指南 - https://m12333.cn/qa/szkre.html</description>
-      <guid isPermaLink="false">073b1a47a4ab7957a0f6420f6d929550</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>河北省省直住房公积金缴存单位账户设立业务指南</title>
-      <link>https://m12333.cn/qa/szkzd.html</link>
-      <description>河北省省直住房公积金缴存单位账户设立业务指南 - https://m12333.cn/qa/szkzd.html</description>
-      <guid isPermaLink="false">2828670485aa190bdec705cfc59e0b12</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>河北省省直住房公积金：转移业务指南</title>
-      <link>https://m12333.cn/qa/szkze.html</link>
-      <description>河北省省直住房公积金：转移业务指南 - https://m12333.cn/qa/szkze.html</description>
-      <guid isPermaLink="false">27dfcbc56baa57b6ba0a34a387d0ac9e</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>河北省省直住房公积金补缴（退缴）业务指南</title>
-      <link>https://m12333.cn/qa/szkzf.html</link>
-      <description>河北省省直住房公积金补缴（退缴）业务指南 - https://m12333.cn/qa/szkzf.html</description>
-      <guid isPermaLink="false">4ba0e37ebd94f0b95666a1119eccc1ce</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>延边州长期护理保险参保缴费指南</title>
-      <link>https://m12333.cn/qa/szkku.html</link>
-      <description>延边州长期护理保险参保缴费指南 - https://m12333.cn/qa/szkku.html</description>
-      <guid isPermaLink="false">b7a17a85cdf8b632df9f7a15bdf450a3</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>河北省省直住房公积金个人账户查询指南</title>
-      <link>https://m12333.cn/qa/szkzc.html</link>
-      <description>河北省省直住房公积金个人账户查询指南 - https://m12333.cn/qa/szkzc.html</description>
-      <guid isPermaLink="false">4a1b4ee99efef2cf708b44bf06304d51</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>武威市 灵活就业人员社保缴费温馨提示</title>
-      <link>https://m12333.cn/qa/szkyu.html</link>
-      <description>武威市 灵活就业人员社保缴费温馨提示 - https://m12333.cn/qa/szkyu.html</description>
-      <guid isPermaLink="false">f49f1ff4bedd5ec6db339b37d0618453</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>铜川市 离休、退休提取住房公积金线上操作指南</title>
-      <link>https://m12333.cn/qa/szkym.html</link>
-      <description>铜川市 离休、退休提取住房公积金线上操作指南 - https://m12333.cn/qa/szkym.html</description>
-      <guid isPermaLink="false">ec227584e68c353e3dfb6f99a0b193a0</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>汕头市 我的贷款结清后怎么办？</title>
-      <link>https://m12333.cn/qa/szkyp.html</link>
-      <description>汕头市 我的贷款结清后怎么办？ - https://m12333.cn/qa/szkyp.html</description>
-      <guid isPermaLink="false">9c8c9123fbf0b1abc19f68510b0cb476</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>大同市 住房公积金个人住房贷款业务热点知识</title>
-      <link>https://m12333.cn/qa/szkys.html</link>
-      <description>大同市 住房公积金个人住房贷款业务热点知识 - https://m12333.cn/qa/szkys.html</description>
-      <guid isPermaLink="false">149fb7d3e65ea812792059f245c74c3d</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>长治市 物业费、房屋装修可提取公积金！办理条件、额度、渠道一文看懂</title>
-      <link>https://m12333.cn/qa/szkyw.html</link>
-      <description>长治市 物业费、房屋装修可提取公积金！办理条件、额度、渠道一文看懂 - https://m12333.cn/qa/szkyw.html</description>
-      <guid isPermaLink="false">34cd9523020a2b33b8c5bf6bc5ebec3e</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>清远市 住房公积金贷款的首付比例是多少？</title>
-      <link>https://m12333.cn/qa/szkyi.html</link>
-      <description>清远市 住房公积金贷款的首付比例是多少？ - https://m12333.cn/qa/szkyi.html</description>
-      <guid isPermaLink="false">3cb668da3e05e53b7b1a54b8e6eaba36</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>孝感市 足不出户，在线办理门诊慢特病病种申报指南</title>
-      <link>https://m12333.cn/qa/szkyz.html</link>
-      <description>孝感市 足不出户，在线办理门诊慢特病病种申报指南 - https://m12333.cn/qa/szkyz.html</description>
-      <guid isPermaLink="false">980415234de190941b558e5e55118c09</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>清远市 装修自住住房如何提取住房公积金？</title>
-      <link>https://m12333.cn/qa/szkyc.html</link>
-      <description>清远市 装修自住住房如何提取住房公积金？ - https://m12333.cn/qa/szkyc.html</description>
-      <guid isPermaLink="false">d4db8e5bbf954eac41477f5e74c921df</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>东营市 关于提取公积金的温馨提示！</title>
-      <link>https://m12333.cn/qa/szkyd.html</link>
-      <description>东营市 关于提取公积金的温馨提示！ - https://m12333.cn/qa/szkyd.html</description>
-      <guid isPermaLink="false">40d1b875dac06d4d402b58c817642315</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>杭州市 企业退休人员档案在哪里、怎么用？这份指引请收好</title>
-      <link>https://m12333.cn/qa/szkye.html</link>
-      <description>杭州市 企业退休人员档案在哪里、怎么用？这份指引请收好 - https://m12333.cn/qa/szkye.html</description>
-      <guid isPermaLink="false">aef90de15279aee7476e5c83fc44a2d2</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Tue, 15 Dec 2026 03:19:12 +0900</lastBuildDate>
     <item>
       <title>焦作市 灵活就业社保政策热点问答</title>
       <link>https://m12333.cn/qa/szkyf.html</link>
@@ -148,6 +29,125 @@
       <description>深圳市 灵活就业人员如何调整缴费基数？什么情况下可以转移养老保险关系？ - https://m12333.cn/qa/szkkp.html</description>
       <guid isPermaLink="false">633391fd543c269358b6decbd996e791</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>汕尾市 城乡居民养老保险待遇申领指南</title>
+      <link>https://m12333.cn/qa/szkka.html</link>
+      <description>汕尾市 城乡居民养老保险待遇申领指南 - https://m12333.cn/qa/szkka.html</description>
+      <guid isPermaLink="false">17561a1cebed6c2aa262e874b7f7baf5</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>南通市会诊转诊服务指南</title>
+      <link>https://m12333.cn/qa/szkkf.html</link>
+      <description>南通市会诊转诊服务指南 - https://m12333.cn/qa/szkkf.html</description>
+      <guid isPermaLink="false">ed5ab01f306596160af93681258835bb</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>如何查询2027年度南通居民医保缴费是否到账？</title>
+      <link>https://m12333.cn/qa/szkau.html</link>
+      <description>如何查询2027年度南通居民医保缴费是否到账？ - https://m12333.cn/qa/szkau.html</description>
+      <guid isPermaLink="false">a83ffdfa7769eeabb831a2dca409e852</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>珠海市 困难群众在大病保险方面有倾斜待遇吗？</title>
+      <link>https://m12333.cn/qa/szkam.html</link>
+      <description>珠海市 困难群众在大病保险方面有倾斜待遇吗？ - https://m12333.cn/qa/szkam.html</description>
+      <guid isPermaLink="false">3abbfbc38f743b8a2d49c256a4237e50</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>珠海职工医保转成居民医保，有待遇等待期吗？</title>
+      <link>https://m12333.cn/qa/szkap.html</link>
+      <description>珠海职工医保转成居民医保，有待遇等待期吗？ - https://m12333.cn/qa/szkap.html</description>
+      <guid isPermaLink="false">2fc2832a1fd7aa853780a48f6081d019</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>哪些人可以参保？陕西城乡居民养老缴费和补贴标准看这里</title>
+      <link>https://m12333.cn/qa/szkas.html</link>
+      <description>哪些人可以参保？陕西城乡居民养老缴费和补贴标准看这里 - https://m12333.cn/qa/szkas.html</description>
+      <guid isPermaLink="false">7458db489c8ab728ca5a9222429a299f</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>聊城市 异地就医备案告知书</title>
+      <link>https://m12333.cn/qa/szkaw.html</link>
+      <description>聊城市 异地就医备案告知书 - https://m12333.cn/qa/szkaw.html</description>
+      <guid isPermaLink="false">b048a667ec03fc03e091686ad6934629</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>上海城乡居民医疗保险线上缴费指南</title>
+      <link>https://m12333.cn/qa/szkai.html</link>
+      <description>上海城乡居民医疗保险线上缴费指南 - https://m12333.cn/qa/szkai.html</description>
+      <guid isPermaLink="false">1bd9827c0800d1eba0a9731cc66e009c</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>北京市 本市职工医保个人账户跨省共济热点问题解答</title>
+      <link>https://m12333.cn/qa/szkar.html</link>
+      <description>北京市 本市职工医保个人账户跨省共济热点问题解答 - https://m12333.cn/qa/szkar.html</description>
+      <guid isPermaLink="false">e1b03978f01b7a2d9faca117b9f5e1ac</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>南宁市 长期护理保险小知识：长护险怎么参保缴费、缴费标准是多少？</title>
+      <link>https://m12333.cn/qa/szkaz.html</link>
+      <description>南宁市 长期护理保险小知识：长护险怎么参保缴费、缴费标准是多少？ - https://m12333.cn/qa/szkaz.html</description>
+      <guid isPermaLink="false">e101267daea662eb64529c8247d3d3f4</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>南宁市长期护理保险定点评估机构名单（21家）</title>
+      <link>https://m12333.cn/qa/szkay.html</link>
+      <description>南宁市长期护理保险定点评估机构名单（21家） - https://m12333.cn/qa/szkay.html</description>
+      <guid isPermaLink="false">4bd5fa9772a84b5d562d51dfda867041</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>南宁市长期护理保险定点长护服务机构名单（100家）</title>
+      <link>https://m12333.cn/qa/szkak.html</link>
+      <description>南宁市长期护理保险定点长护服务机构名单（100家） - https://m12333.cn/qa/szkak.html</description>
+      <guid isPermaLink="false">62aa48ca7180b44a6d0d6240c692de4a</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>惠州市 城乡居民基本医保热点问题解答</title>
+      <link>https://m12333.cn/qa/szkaa.html</link>
+      <description>惠州市 城乡居民基本医保热点问题解答 - https://m12333.cn/qa/szkaa.html</description>
+      <guid isPermaLink="false">d5e27c0a6b62ba11b17acaebf565a505</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>福建省 政策解读《关于新增部分医疗机构制剂纳入医保基金支付范围的通知》</title>
+      <link>https://m12333.cn/qa/szkbu.html</link>
+      <description>福建省 政策解读《关于新增部分医疗机构制剂纳入医保基金支付范围的通知》 - https://m12333.cn/qa/szkbu.html</description>
+      <guid isPermaLink="false">e751026e4385149f7f597e072151d0dd</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>娄底市 2026年一次性扩岗补助政策办理温馨提示</title>
+      <link>https://m12333.cn/qa/szkbm.html</link>
+      <description>娄底市 2026年一次性扩岗补助政策办理温馨提示 - https://m12333.cn/qa/szkbm.html</description>
+      <guid isPermaLink="false">9bc077e5fc4cef07bdc2339a5aa77eeb</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>咸阳市各级劳动保障监察投诉举报联系方式一览表</title>
+      <link>https://m12333.cn/qa/szkbk.html</link>
+      <description>咸阳市各级劳动保障监察投诉举报联系方式一览表 - https://m12333.cn/qa/szkbk.html</description>
+      <guid isPermaLink="false">28bf44f33ad338ade877bf6652363892</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>洛阳市 关于灵活就业人员按时缴纳2026年度企业职工基本养老保险费的温馨提醒</title>
+      <link>https://m12333.cn/qa/szkcp.html</link>
+      <description>洛阳市 关于灵活就业人员按时缴纳2026年度企业职工基本养老保险费的温馨提醒 - https://m12333.cn/qa/szkcp.html</description>
+      <guid isPermaLink="false">13c38a9fe239f98c9a1eb9fd7a5442de</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
