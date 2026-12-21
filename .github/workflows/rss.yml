@@ -13,7 +13,7 @@ on:
 jobs:
   generate-rss:
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: リポジトリのチェックアウト
         uses: actions/checkout@v4
@@ -22,36 +22,26 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           # rebase を安全に行うため全履歴を取得
           fetch-depth: 0
-      
+
       - name: Python のセットアップ
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      
-      - name: Chromeのインストール
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y google-chrome-stable
-          google-chrome --version
-      
-      - name: ChromeDriverのインストール
-        run: |
-          CHROME_VERSION=$(google-chrome --version | grep -oP '\d+\.\d+\.\d+\.\d+')
-          CHROME_MAJOR=$(echo $CHROME_VERSION | cut -d. -f1)
-          wget -q "https://edgedl.me.gvt1.com/edgedl/chrome/chrome-for-testing/${CHROME_VERSION}/linux64/chromedriver-linux64.zip"
-          unzip chromedriver-linux64.zip
-          sudo mv chromedriver-linux64/chromedriver /usr/local/bin/
-          sudo chmod +x /usr/local/bin/chromedriver
-          chromedriver --version
-      
+
+      - name: Chrome と ChromeDriver のセットアップ
+        uses: browser-actions/setup-chrome@v2
+        with:
+          chrome-version: stable
+          install-chromedriver: true
+
       - name: 依存パッケージのインストール
         run: |
           pip install requests beautifulsoup4 feedgen selenium webdriver-manager
-      
+
       - name: RSS フィード生成
         run: |
           python generate_rss.py
-      
+
       - name: 生成されたRSSファイルを確認
         run: |
           ls -la
@@ -61,7 +51,7 @@ jobs:
           else
             echo "⚠ RSSファイルが生成されていません"
           fi
-      
+
       - name: 変更をコミット＆プッシュ
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
@@ -73,7 +63,7 @@ jobs:
           git push
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      
+
       # 60日間の無効化対策（keepalive）
       - name: Keepalive（ワークフロー無効化防止）
         if: always()
