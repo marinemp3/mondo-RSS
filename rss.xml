@@ -8,42 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python RSS Feed Generator (Selenium)</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:59:18 +0900</lastBuildDate>
-    <item>
-      <title>政策解读《金华市社会保障卡居民服务“一卡通”积分管理办法（试行）》</title>
-      <link>https://m12333.cn/qa/szbcc.html</link>
-      <description>政策解读《金华市社会保障卡居民服务“一卡通”积分管理办法（试行）》 - https://m12333.cn/qa/szbcc.html</description>
-      <guid isPermaLink="false">c5c684251d3d52d09cb457efe449f34b</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>成都市 怎么帮家人缴纳城乡居民医保？</title>
-      <link>https://m12333.cn/qa/szbdy.html</link>
-      <description>成都市 怎么帮家人缴纳城乡居民医保？ - https://m12333.cn/qa/szbdy.html</description>
-      <guid isPermaLink="false">8737cebc20447f146c000f1ccf63894a</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>北京市 社保卡预挂失或补换卡期间，医保码能否继续使用？</title>
-      <link>https://m12333.cn/qa/szbdk.html</link>
-      <description>北京市 社保卡预挂失或补换卡期间，医保码能否继续使用？ - https://m12333.cn/qa/szbdk.html</description>
-      <guid isPermaLink="false">b85d0f3c3618eebef9729c07648b0a43</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>重庆市 城乡居民基本养老保险参保人员去世后，遗属能得到哪些补助？</title>
-      <link>https://m12333.cn/qa/szbda.html</link>
-      <description>重庆市 城乡居民基本养老保险参保人员去世后，遗属能得到哪些补助？ - https://m12333.cn/qa/szbda.html</description>
-      <guid isPermaLink="false">70d462e1da0139ddd1546db0dfff8b58</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>北京市 试用期员工离职，公司需要支付经济补偿金吗？</title>
-      <link>https://m12333.cn/qa/szbdb.html</link>
-      <description>北京市 试用期员工离职，公司需要支付经济补偿金吗？ - https://m12333.cn/qa/szbdb.html</description>
-      <guid isPermaLink="false">2b9c4cfcc528dbd6fc31ebefa053ec1f</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Wed, 23 Dec 2026 15:57:52 +0900</lastBuildDate>
     <item>
       <title>北京市 继承养老保险个人账户余额，具体怎么办理？</title>
       <link>https://m12333.cn/qa/szbdc.html</link>
@@ -148,6 +113,41 @@
       <description>图文解读《汕头市长期护理保险实施办法》 - https://m12333.cn/qa/szcus.html</description>
       <guid isPermaLink="false">1d467564000e8d5539a2eb6b121ae241</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>淮北市 市公积金中心单位网厅CA延期操作指南</title>
+      <link>https://m12333.cn/qa/szcpk.html</link>
+      <description>淮北市 市公积金中心单位网厅CA延期操作指南 - https://m12333.cn/qa/szcpk.html</description>
+      <guid isPermaLink="false">c07792979a0128f3d611e63d238083f5</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>惠州市 关于2026年度城乡居民基本养老保险参保缴费的温馨提示</title>
+      <link>https://m12333.cn/qa/szcpb.html</link>
+      <description>惠州市 关于2026年度城乡居民基本养老保险参保缴费的温馨提示 - https://m12333.cn/qa/szcpb.html</description>
+      <guid isPermaLink="false">038788d100ef8a92636b60b4ebfc8ec7</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>政策解读《益阳市长期护理保险制度实施细则》</title>
+      <link>https://m12333.cn/qa/szcmp.html</link>
+      <description>政策解读《益阳市长期护理保险制度实施细则》 - https://m12333.cn/qa/szcmp.html</description>
+      <guid isPermaLink="false">7dc012578eabdd6dd0b06d075bdd71f8</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>政策解读《贵阳市建立长期护理保险制度实施方案》</title>
+      <link>https://m12333.cn/qa/szcms.html</link>
+      <description>政策解读《贵阳市建立长期护理保险制度实施方案》 - https://m12333.cn/qa/szcms.html</description>
+      <guid isPermaLink="false">c6765fe08da29117cde6c7c535c965f1</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>南充市 关于及时缴纳社会保险费的温馨提示</title>
+      <link>https://m12333.cn/qa/szcmw.html</link>
+      <description>南充市 关于及时缴纳社会保险费的温馨提示 - https://m12333.cn/qa/szcmw.html</description>
+      <guid isPermaLink="false">5dde7d3bfe6606517dca7dff7a81df9e</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
