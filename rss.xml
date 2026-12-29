@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python RSS Feed Generator (Selenium)</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 20:55:38 +0900</lastBuildDate>
-    <item>
-      <title>浙江省 图文解读《关于公布手术和治疗辅助操作类医疗服务价格项目及医保支付政策的通知》</title>
-      <link>https://m12333.cn/qa/szepe.html</link>
-      <description>浙江省 图文解读《关于公布手术和治疗辅助操作类医疗服务价格项目及医保支付政策的通知》 - https://m12333.cn/qa/szepe.html</description>
-      <guid isPermaLink="false">71c593c967756a0a0b6004e47831197c</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 04:31:12 +0900</lastBuildDate>
     <item>
       <title>浙江省 政策解读《关于公布手术和治疗辅助操作类医疗服务价格项目及医保支付政策的通知》</title>
       <link>https://m12333.cn/qa/szepf.html</link>
@@ -147,6 +140,13 @@
       <link>https://m12333.cn/qa/szeyz.html</link>
       <description>青岛市 《关于调整部分医疗服务项目医保支付政策的通知》政策问答 - https://m12333.cn/qa/szeyz.html</description>
       <guid isPermaLink="false">3d67448b2e019545e54147ae81a485ce</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>政策解读《福建省省本级建立长期护理保险制度实施方案》</title>
+      <link>https://m12333.cn/qa/szeyc.html</link>
+      <description>政策解读《福建省省本级建立长期护理保险制度实施方案》 - https://m12333.cn/qa/szeyc.html</description>
+      <guid isPermaLink="false">16e9004a9af33df99891a26bd15cf399</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
