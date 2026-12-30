@@ -8,28 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python RSS Feed Generator (Selenium)</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 10:05:31 +0900</lastBuildDate>
-    <item>
-      <title>浙江省 政策解读《关于公布手术和治疗辅助操作类医疗服务价格项目及医保支付政策的通知》</title>
-      <link>https://m12333.cn/qa/szepf.html</link>
-      <description>浙江省 政策解读《关于公布手术和治疗辅助操作类医疗服务价格项目及医保支付政策的通知》 - https://m12333.cn/qa/szepf.html</description>
-      <guid isPermaLink="false">1a608d0782ee943facb9d6ea8325539f</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>扬州市 政策解读《关于延续优化住房公积金贷款政策的通知》</title>
-      <link>https://m12333.cn/qa/szesp.html</link>
-      <description>扬州市 政策解读《关于延续优化住房公积金贷款政策的通知》 - https://m12333.cn/qa/szesp.html</description>
-      <guid isPermaLink="false">f95ac3a96aac96c5afe56c5ef89f0851</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>许昌市 政策解读《关于调整住房公积金装修提取有关事项的通知》（2026年）</title>
-      <link>https://m12333.cn/qa/szesc.html</link>
-      <description>许昌市 政策解读《关于调整住房公积金装修提取有关事项的通知》（2026年） - https://m12333.cn/qa/szesc.html</description>
-      <guid isPermaLink="false">fc59664a63075db8089ad4306b8db451</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Wed, 30 Dec 2026 17:11:39 +0900</lastBuildDate>
     <item>
       <title>订立电子劳动合同时如何进行电子签名？</title>
       <link>https://m12333.cn/qa/szesr.html</link>
@@ -148,6 +127,27 @@
       <description>政策解读《福建省省本级建立长期护理保险制度实施方案》 - https://m12333.cn/qa/szeyc.html</description>
       <guid isPermaLink="false">16e9004a9af33df99891a26bd15cf399</guid>
       <pubDate>Tue, 29 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>福建省 政策解读《关于执行〈国家基本医疗保险、生育保险和工伤保险药品目录〉以及〈商业健康保险创…</title>
+      <link>https://m12333.cn/qa/szear.html</link>
+      <description>福建省 政策解读《关于执行〈国家基本医疗保险、生育保险和工伤保险药品目录〉以及〈商业健康保险创… - https://m12333.cn/qa/szear.html</description>
+      <guid isPermaLink="false">6178c8381800a7438bb800ac7dc7250c</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>连云港市 致全市广大用人单位的一封信——关于依法履行住房公积金缴存义务的提示</title>
+      <link>https://m12333.cn/qa/szeaa.html</link>
+      <description>连云港市 致全市广大用人单位的一封信——关于依法履行住房公积金缴存义务的提示 - https://m12333.cn/qa/szeaa.html</description>
+      <guid isPermaLink="false">22ef178912ea9d2a903f2f3ab5185b45</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>年末办理公积金业务，请查收毕节市住房公积金个人业务办事指南</title>
+      <link>https://m12333.cn/qa/szeaf.html</link>
+      <description>年末办理公积金业务，请查收毕节市住房公积金个人业务办事指南 - https://m12333.cn/qa/szeaf.html</description>
+      <guid isPermaLink="false">55116d384571069126f7a8ddb0852257</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
